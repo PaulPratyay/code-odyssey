@@ -1,0 +1,27 @@
+random.random() → a function that takes no arguments and returns a float in [0.0, 1.0).
+
+=> random.random() * 10
+
+    -> First makes a number in [0.0, 1.0) (0 included, 1 excluded)
+
+    -> Then multiplies by 10 → result is in [0.0, 10.0)
+
+    -> Never exactly 10.0 (it can be 0.0)
+
+
+random.uniform(a, b) → a function that takes two arguments (a, b) and returns a float in (typically) [a, b].
+
+=> random.uniform(0, 10)
+
+    -> Directly picks from [0.0, 10.0]
+
+    -> Due to how it’s implemented, it can return 10.0 (rare, but possible) and also 0.0
+
+So:
+
+    -> If you must exclude 10, use random.random() * 10.
+
+    -> If you’re fine with including 10, use random.uniform(0, 10).
+
+    -> Functionally they are both uniform over the interval; the main practical difference is whether the upper bound is
+       excluded (random()*10) or potentially included (uniform).

@@ -1,0 +1,13 @@
+database_list = ["postgresql",
+                 "mysql",
+                 "oracle",
+                 "mongodb",
+                 "cassandra",
+                 "redis",
+                 "mariadb",
+                 "dynamodb",
+                 "bigquery",
+                 "elasticsearch",
+                 "cockroachdb",
+                 "influxdb",
+                 "snowflake"]

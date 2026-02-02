@@ -1,0 +1,19 @@
+Chars:  P   y   t   h   o   n
+Index:  0   1   2   3   4   5
+
+
+1) "Python"[1:4] → yth
+
+start at index 1 (y)
+
+take up to but not including index 4
+
+picks indices 1, 2, 3 → y t h
+
+2) "Python"[::2] → Pto
+
+start defaults to 0, end defaults to the end
+
+step 2 means take every second character
+
+picks indices 0, 2, 4 → P t o
